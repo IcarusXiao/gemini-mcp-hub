@@ -1,0 +1,27 @@
+{
+  "port": 8765,
+  "auth_token": "",
+  "allowed_roots": [
+    "C:\\Users\\yourname\\Documents\\my-project",
+    "D:\\workspace"
+  ],
+  "search_exclude_dirs": [],
+  "search_exclude_paths": [],
+  "search_time_limit_seconds": 8,
+  "search_file_limit": 10000,
+  "ssh_hosts": {
+    "my_server": {
+      "description": "Remote Linux host",
+      "argv": [
+        "ssh",
+        "-o",
+        "BatchMode=yes",
+        "-o",
+        "ConnectTimeout=10",
+        "-o",
+        "StrictHostKeyChecking=yes",
+        "user@your-server-ip"
+      ]
+    }
+  }
+}

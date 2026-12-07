@@ -1,0 +1,28 @@
+# 个人配置（含本机路径、服务器 IP、密钥路径）
+config.json
+README_local.md
+
+# 运行产物
+jobs/
+*.log
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 密钥与环境变量（防误提交）
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+*_ed25519
+*_known_hosts
+ngrok.yml
+
+# 内部备份与验证产物（含旧版 config 快照）
+排错与更新记录/05修改前备份/
+排错与更新记录/05sha256.json
+排错与更新记录/05验证结果.txt
+*.bak
